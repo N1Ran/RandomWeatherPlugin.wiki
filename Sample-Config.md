@@ -1,0 +1,62 @@
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<RandomWeatherConfig xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Enable>true</Enable>
+  <WeatherInterval>30</WeatherInterval>
+  <CustomWeatherRules>
+    <CustomWeatherRule>
+      <PlanetId>3868533696819502467</PlanetId>
+      <WeatherList>
+        <string>SnowLight</string>
+        <string>FogLight</string>
+        <string>RainLight</string>
+      </WeatherList>
+      <Interval>30</Interval>
+    </CustomWeatherRule>
+    <CustomWeatherRule>
+      <PlanetId>7227078719122709097</PlanetId>
+      <WeatherList>
+        <string>SnowLight</string>
+        <string>SnowHeavy</string>
+        <string>FogLight</string>
+        <string>FogHeavy</string>
+        <string>RainLight</string>
+        <string>RainHeavy</string>
+        <string>ThunderStormLight</string>
+        <string>ThunderStormHeavy</string>
+      </WeatherList>
+      <Interval>30</Interval>
+    </CustomWeatherRule>
+    <CustomWeatherRule>
+      <PlanetId>7376538848170297803</PlanetId>
+      <WeatherList>
+        <string>SnowLight</string>
+        <string>SnowHeavy</string>
+        <string>FogLight</string>
+        <string>FogHeavy</string>
+        <string>RainLight</string>
+        <string>RainHeavy</string>
+        <string>ThunderStormLight</string>
+        <string>ThunderStormHeavy</string>
+        <string>MarsStormLight</string>
+        <string>MarsStormHeavy</string>
+        <string>SandStormLight</string>
+        <string>SandStromHeavy</string>
+      </WeatherList>
+      <Interval>30</Interval>
+    </CustomWeatherRule>
+    <CustomWeatherRule>
+      <PlanetId>6525117208432977790</PlanetId>
+      <WeatherList>
+        <string>SnowLight</string>
+        <string>SnowHeavy</string>
+        <string>FogLight</string>
+        <string>FogHeavy</string>
+        <string>ThunderStormLight</string>
+        <string>ThunderStormHeavy</string>
+      </WeatherList>
+      <Interval>30</Interval>
+    </CustomWeatherRule>
+  </CustomWeatherRules>
+</RandomWeatherConfig>
+```
